@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Formulario de contacto e información de la Ingeniería en Tecnologías de la Información e Innovación Digital de la Universidad Politécnica de Chiapas."
+    />
+
+    <title>Contacto e Informes | ITIID UPChiapas</title>
+
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+
+  <body>
+    <header class="main-header">
+      <div class="container header-content">
+        <div class="logo-area">
+          <img
+            src="../img3/logo.png"
+            alt="Logo de la Universidad Politécnica de Chiapas"
+            class="logo-header"
+          />
+
+          <h1>ITIID - UPChiapas</h1>
+        </div>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="Landing.html">Inicio</a>
+
+          <a href="planestudio.html">Plan de Estudios</a>
+
+          <a href="Contacto.html" class="active" aria-current="page">
+            Contacto
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="info-section form-section">
+        <h2>Solicitar Información</h2>
+
+        <p>
+          Déjanos tus datos y un asesor se pondrá en contacto contigo para
+          resolver tus dudas sobre el proceso de admisión.
+        </p>
+
+        <form id="form-contacto" class="contact-form" autocomplete="on">
+          <div class="form-group">
+            <label for="nombre">Nombre completo:</label>
+
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ej. Juan Pérez"
+              autocomplete="name"
+              minlength="3"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico:</label>
+
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="juan.perez@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono:</label>
+
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="961 123 4567"
+              autocomplete="tel"
+              inputmode="tel"
+              pattern="[0-9+\s()-]{10,18}"
+              title="Escribe un número telefónico válido de entre 10 y 18 caracteres."
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="preparatoria"> Preparatoria de procedencia: </label>
+
+            <input
+              type="text"
+              id="preparatoria"
+              name="preparatoria"
+              placeholder="Ej. CBTis 233, COBACH 13..."
+              minlength="3"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje"> ¿Tienes alguna duda en específico? </label>
+
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Escribe tu mensaje aquí..."
+              minlength="10"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Enviar solicitud</button>
+
+          <p id="form-response" class="hidden-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <div class="container">
+        <p>
+          &copy;
+          <span id="anio-actual">2026</span>
+          Universidad Politécnica de Chiapas.
+        </p>
+      </div>
+    </footer>
+
+    <script src="../JS/js.js"></script>
+  </body>
+</html>
